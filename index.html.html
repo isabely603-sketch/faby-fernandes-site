@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faby Fernandes Doces | Cardápio Especial de Natal</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Great Vibes (cursiva elegante), Playfair Display (serifada sofisticada), Plus Jakarta Sans (leitura limpa) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome para ícones elegantes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        rosa: {
+                            claro: '#FCE4EC',
+                            suave: '#F8BBD0',
+                            destaque: '#F48FB1',
+                            escuro: '#E91E63'
+                        },
+                        marrom: {
+                            claro: '#6D4C41',
+                            chocolate: '#4E342E',
+                            intenso: '#3E2723'
+                        },
+                        preto: {
+                            elegante: '#1A1A1A',
+                            profundo: '#111111'
+                        },
+                        dourado: {
+                            natal: '#D4AF37',
+                            brilho: '#F3E5AB'
+                        }
+                    },
+                    fontFamily: {
+                        cursiva: ['"Great Vibes"', 'cursive'],
+                        serifa: ['"Playfair Display"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Estilos personalizados e animações natalinas sutis */
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #FFFFFF;
+            color: #1A1A1A;
+            overflow-x: hidden;
+        }
+
+        .font-cursiva { font-family: 'Great Vibes', cursive; }
+        .font-serifa { font-family: 'Playfair Display', serif; }
+
+        /* Efeito de brilho dourado suave */
+        .gold-shimmer {
+            background: linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #D4AF37 100%);
+            background-size: 200% auto;
+            animation: shimmer 4s linear infinite;
+        }
+
+        @keyframes shimmer {
+            to { background-position: 200% center; }
+        }
+
+        /* Flutuação suave da guirlanda */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        .animate-float {
+            animation: floatSlow 5s ease-in-out infinite;
+        }
+
+        /* Partículas de neve/brilho no Hero */
+        .snowflake {
+            position: absolute;
+            top: -10px;
+            color: #FFFFFF;
+            user-select: none;
+            pointer-events: none;
+            z-index: 5;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(-10px) rotate(0deg);
+                opacity: 0;
+            }
+            15% { opacity: 0.85; }
+            85% { opacity: 0.85; }
+            100% {
+                transform: translateY(105vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Estilos exclusivos para impressão / geração limpa de PDF em A4 */
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #pdf-printable-area, #pdf-printable-area * {
+                visibility: visible;
+            }
+            #pdf-printable-area {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                margin: 0;
+                padding: 12mm;
+                background: #1A1A1A !important;
+                color: #FFFFFF !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-rosa-suave selection:text-marrom-intenso">
+
+    <!-- Container de Flocos de Neve / Brilhos Natalinos -->
+    <div id="snow-container" class="fixed inset-0 pointer-events-none z-40 overflow-hidden" aria-hidden="true"></div>
+
+    <!-- Barra Superior Natalina -->
+    <div class="bg-preto-profundo text-white text-xs sm:text-sm py-2 px-4 text-center border-b border-dourado-natal/30 relative z-30">
+        <span class="inline-flex items-center gap-2">
+            <i class="fa-solid fa-snowflake text-rosa-destaque animate-spin" style="animation-duration: 10s;"></i>
+            <span>Encomendas de Natal abertas! Garanta sua sobremesa artesanal pelo WhatsApp:</span>
+            <a href="https://wa.me/5517997032063?text=Ol%C3%A1%20Faby!%20Gostaria%20de%20fazer%20uma%20encomenda%20de%20Natal." target="_blank" rel="noopener noreferrer" class="font-semibold text-rosa-suave hover:text-white underline decoration-dourado-natal transition">
+                (17) 99703-2063
+            </a>
+        </span>
+    </div>
+
+    <!-- Navegação Principal -->
+    <header class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-rosa-claro shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Marca / Logo Compacta -->
+            <a href="#inicio" class="flex items-center gap-3 group">
+                <div class="w-12 h-12 rounded-full bg-rosa-claro border-2 border-marrom-chocolate flex items-center justify-center shadow-sm group-hover:scale-105 transition">
+                    <span class="font-cursiva text-2xl text-marrom-intenso leading-none pt-1">FF</span>
+                </div>
+                <div>
+                    <div class="flex items-baseline gap-1.5">
+                        <span class="font-cursiva text-3xl text-marrom-intenso leading-none">Faby</span>
+                        <span class="font-cursiva text-3xl text-rosa-destaque leading-none">Fernandes</span>
+                    </div>
+                    <p class="text-[11px] uppercase tracking-[0.25em] text-marrom-claro font-semibold -mt-1">• doces artesanais •</p>
+                </div>
+            </a>
+
+            <!-- Links Desktop -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-preto-elegante">
+                <a href="#inicio" class="hover:text-marrom-chocolate transition">Início</a>
+                <a href="#sobre" class="hover:text-marrom-chocolate transition">Nossa Essência</a>
+                <a href="#cardapio" class="hover:text-marrom-chocolate transition">Cardápio de Natal</a>
+                <a href="#como-pedir" class="hover:text-marrom-chocolate transition">Como Encomendar</a>
+            </nav>
+
+            <!-- Botões de Ação Header -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <!-- Botão Elegante para PDF -->
+                <button onclick="openPdfModal()" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-full bg-rosa-claro hover:bg-rosa-suave text-marrom-intenso border border-rosa-destaque/50 text-xs sm:text-sm font-semibold transition shadow-sm cursor-pointer" title="Visualizar e Baixar Cardápio em PDF">
+                    <i class="fa-solid fa-file-pdf text-marrom-chocolate text-base"></i>
+                    <span class="hidden sm:inline">Cardápio PDF</span>
+                </button>
+
+                <!-- Botão Carrinho / Pedido -->
+                <button onclick="toggleCartDrawer()" class="relative inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-marrom-chocolate hover:bg-marrom-intenso text-white text-xs sm:text-sm font-semibold transition shadow-md cursor-pointer">
+                    <i class="fa-solid fa-bag-shopping text-rosa-suave"></i>
+                    <span class="hidden sm:inline">Meu Pedido</span>
+                    <span id="header-cart-badge" class="bg-rosa-destaque text-preto-profundo font-bold text-xs w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- SEÇÃO 1: HERO NATALINO -->
+    <section id="inicio" class="relative bg-gradient-to-b from-rosa-claro via-[#FFF5F8] to-white pt-10 pb-16 lg:py-20 overflow-hidden">
+        <!-- Detalhes decorativos sutis de fundo -->
+        <div class="absolute top-0 right-0 w-96 h-96 bg-rosa-suave/30 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-80 h-80 bg-marrom-claro/10 rounded-full blur-3xl translate-y-1/3 -translate-x-1/4 pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- Coluna de Texto e Ações -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-dourado-natal/50 shadow-sm">
+                        <i class="fa-solid fa-star text-dourado-natal text-xs"></i>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-marrom-chocolate">Edição Especial de Natal</span>
+                    </div>
+
+                    <h1 class="font-serifa text-4xl sm:text-5xl lg:text-6xl font-bold text-preto-elegante leading-tight">
+                        Adoce sua noite de Natal com o carinho da 
+                        <span class="block font-cursiva text-5xl sm:text-6xl lg:text-7xl text-marrom-chocolate font-normal mt-1">
+                            Faby Fernandes <span class="text-rosa-destaque">Doces</span>
+                        </span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-marrom-claro max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Sobremesas artesanais preparadas com ingredientes selecionados, receitas afetivas e um toque especial de amor para tornar sua ceia em família ainda mais inesquecível.
+                    </p>
+
+                    <!-- Grupo de Botões Principais -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3.5 pt-2">
+                        <a href="#cardapio" class="inline-flex items-center gap-2.5 px-7 py-4 rounded-full bg-marrom-chocolate hover:bg-marrom-intenso text-white font-semibold text-sm sm:text-base shadow-lg hover:shadow-xl transition transform hover:-translate-y-0.5">
+                            <i class="fa-solid fa-utensils text-rosa-suave"></i>
+                            <span>Explorar Cardápio de Natal</span>
+                        </a>
+
+                        <!-- Botão Elegante para PDF -->
+                        <button onclick="openPdfModal()" class="inline-flex items-center gap-2.5 px-6 py-4 rounded-full bg-white hover:bg-rosa-claro text-preto-elegante border-2 border-marrom-chocolate/20 hover:border-marrom-chocolate font-semibold text-sm sm:text-base shadow-md transition cursor-pointer">
+                            <i class="fa-solid fa-file-pdf text-rosa-escuro text-lg"></i>
+                            <span>Baixar Cardápio em PDF</span>
+                        </button>
+
+                        <a href="https://wa.me/5517997032063?text=Ol%C3%A1%20Faby%20Fernandes!%20Vi%20o%20card%C3%A1pio%20de%20Natal%20e%20gostaria%20de%20fazer%20uma%20encomenda." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-6 py-4 rounded-full bg-preto-elegante hover:bg-preto-profundo text-white font-semibold text-sm sm:text-base shadow-md transition">
+                            <i class="fa-brands fa-whatsapp text-green-400 text-lg"></i>
+                            <span>Pedir no WhatsApp</span>
+                        </a>
+                    </div>
+
+                    <!-- Selos rápidos de confiança -->
+                    <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-xs sm:text-sm text-marrom-intenso font-medium">
+                        <span class="flex items-center gap-2">
+                            <i class="fa-solid fa-heart text-rosa-destaque"></i> Feito com amor e carinho
+                        </span>
+                        <span class="flex items-center gap-2">
+                            <i class="fa-solid fa-award text-dourado-natal"></i> Ingredientes selecionados
+                        </span>
+                        <span class="flex items-center gap-2">
+                            <i class="fa-solid fa-leaf text-green-600"></i> Opção Linha Fit disponível
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Coluna Visual: Guirlanda Natalina Oficial Inspirada na Logo -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-[430px] animate-float">
+                        <!-- Moldura circular elegante inspirada na logo enviada -->
+                        <div class="bg-[#FDF4F6] rounded-full p-5 sm:p-7 shadow-2xl border-4 border-white ring-2 ring-dourado-natal/50 relative">
+                            <svg viewBox="0 0 420 420" class="w-full h-auto drop-shadow-sm" role="img" aria-label="Logo Natalina Faby Fernandes Doces">
+                                <defs>
+                                    <linearGradient id="ribbonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#F8BBD0"/>
+                                        <stop offset="50%" stop-color="#FFF0F5"/>
+                                        <stop offset="100%" stop-color="#F8BBD0"/>
+                                    </linearGradient>
+                                    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#D4AF37"/>
+                                        <stop offset="50%" stop-color="#F3E5AB"/>
+                                        <stop offset="100%" stop-color="#B8860B"/>
+                                    </linearGradient>
+                                </defs>
+
+                                <!-- Círculo de ramos de pinheiro natalino -->
+                                <circle cx="210" cy="215" r="165" fill="none" stroke="#2E5A36" stroke-width="26" stroke-dasharray="18 8" stroke-linecap="round"/>
+                                <circle cx="210" cy="215" r="158" fill="none" stroke="#3E7B48" stroke-width="18" stroke-dasharray="12 10" stroke-linecap="round"/>
+                                <circle cx="210" cy="215" r="172" fill="none" stroke="#1E4025" stroke-width="10" stroke-dasharray="6 14" stroke-linecap="round"/>
+
+                                <!-- Bolinhas de Natal Rosa Claro e Douradas na Guirlanda -->
+                                <circle cx="115" cy="75" r="13" fill="#F48FB1" stroke="#D4AF37" stroke-width="2"/>
+                                <circle cx="305" cy="75" r="13" fill="#F48FB1" stroke="#D4AF37" stroke-width="2"/>
+                                <circle cx="62" cy="175" r="11" fill="#C2185B" stroke="#D4AF37" stroke-width="2"/>
+                                <circle cx="358" cy="175" r="14" fill="url(#goldGrad)"/>
+                                <circle cx="355" cy="255" r="13" fill="#AD1457" stroke="#D4AF37" stroke-width="2"/>
+                                <!-- Frutinhas vermelhas de azevinho -->
+                                <circle cx="210" cy="48" r="5" fill="#C62828"/>
+                                <circle cx="202" cy="54" r="5" fill="#C62828"/>
+                                <circle cx="218" cy="54" r="5" fill="#C62828"/>
+
+                                <!-- Laços Rosa Claro e Dourado nas laterais -->
+                                <g transform="translate(52, 145) rotate(-15)">
+                                    <path d="M0,0 C-18,-15 -28,10 0,5 C28,10 18,-15 0,0 Z" fill="#F48FB1" stroke="#4E342E" stroke-width="1"/>
+                                    <path d="M0,5 L-10,24 L-2,20 Z" fill="#F8BBD0"/>
+                                    <path d="M0,5 L10,24 L2,20 Z" fill="#F8BBD0"/>
+                                    <circle cx="0" cy="3" r="4" fill="#F8BBD0"/>
+                                </g>
+                                <g transform="translate(366, 145) rotate(15)">
+                                    <path d="M0,0 C-18,-15 -28,10 0,5 C28,10 18,-15 0,0 Z" fill="url(#goldGrad)" stroke="#4E342E" stroke-width="1"/>
+                                    <path d="M0,5 L-10,24 L-2,20 Z" fill="#D4AF37"/>
+                                    <path d="M0,5 L10,24 L2,20 Z" fill="#D4AF37"/>
+                                    <circle cx="0" cy="3" r="4" fill="#F3E5AB"/>
+                                </g>
+
+                                <!-- Faixa Superior "Feliz Natal" -->
+                                <path d="M85,95 Q210,55 335,95 L322,135 Q210,98 98,135 Z" fill="url(#ribbonGrad)" stroke="#D4AF37" stroke-width="2.5"/>
+                                <text x="210" y="108" text-anchor="middle" font-family="'Great Vibes', cursive" font-size="40" fill="#8E2430" font-weight="bold">Feliz Natal</text>
+
+                                <!-- Tipografia Central Oficial Faby Fernandes -->
+                                <text x="200" y="185" text-anchor="middle" font-family="'Great Vibes', cursive" font-size="68" fill="#3E2723">Faby</text>
+                                <!-- Coração rosa delicado ao lado de Faby -->
+                                <path d="M275,160 C275,152 287,152 287,160 C287,168 275,176 275,176 C275,176 263,168 263,160 C263,152 275,152 275,160 Z" fill="none" stroke="#F48FB1" stroke-width="2.5"/>
+
+                                <text x="210" y="238" text-anchor="middle" font-family="'Great Vibes', cursive" font-size="62" fill="#E96A8D">Fernandes</text>
+
+                                <!-- Linha • doces • -->
+                                <line x1="125" y1="258" x2="165" y2="258" stroke="#F48FB1" stroke-width="2"/>
+                                <circle cx="171" cy="258" r="2.5" fill="#F48FB1"/>
+                                <text x="210" y="263" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="600" letter-spacing="3" fill="#4E342E">doces</text>
+                                <circle cx="249" cy="258" r="2.5" fill="#F48FB1"/>
+                                <line x1="255" y1="258" x2="295" y2="258" stroke="#F48FB1" stroke-width="2"/>
+
+                                <!-- Telefone com ícone WhatsApp -->
+                                <circle cx="145" cy="292" r="10" fill="#E96A8D"/>
+                                <path d="M142,288 C141,291 144,295 148,296 L150,294 L148,292 L147,293 C145,292 144,291 144,290 L145,289 Z" fill="#FFFFFF"/>
+                                <text x="223" y="297" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="700" fill="#3E2723">17 99703-2063</text>
+
+                                <!-- Docinhos Ilustrados na Base da Guirlanda -->
+                                <!-- Brigadeiro forminha rosa -->
+                                <g transform="translate(105, 338)">
+                                    <polygon points="-18,0 18,0 14,18 -14,18" fill="#F48FB1"/>
+                                    <circle cx="0" cy="-4" r="17" fill="#3E2723"/>
+                                    <circle cx="-5" cy="-8" r="2" fill="#6D4C41"/>
+                                    <circle cx="5" cy="-6" r="2" fill="#6D4C41"/>
+                                    <circle cx="0" cy="-12" r="2" fill="#6D4C41"/>
+                                </g>
+                                <!-- Morango banhado com listras rosa -->
+                                <g transform="translate(152, 355)">
+                                    <path d="M0,-14 C12,-14 15,2 0,16 C-15,2 -12,-14 0,-14 Z" fill="#4E342E"/>
+                                    <path d="M-9,-4 Q0,-1 9,-4 M-8,3 Q0,6 8,3" stroke="#F48FB1" stroke-width="2.5" fill="none"/>
+                                    <path d="M-6,-15 L0,-11 L6,-15 L0,-19 Z" fill="#2E7D32"/>
+                                </g>
+                                <!-- Cupcake / Bombom central de chocolate -->
+                                <g transform="translate(210, 352)">
+                                    <polygon points="-20,2 20,2 15,22 -15,22" fill="#3E2723"/>
+                                    <path d="M-18,2 Q0,-22 18,2 Z" fill="#5D4037"/>
+                                    <path d="M-12,-6 Q0,-24 12,-6 Z" fill="#4E342E"/>
+                                    <rect x="-4" y="-16" width="5" height="5" fill="#3E2723" transform="rotate(15)"/>
+                                </g>
+                                <!-- Bicho de pé rosa -->
+                                <g transform="translate(268, 345)">
+                                    <polygon points="-16,0 16,0 12,16 -12,16" fill="#3E2723"/>
+                                    <circle cx="0" cy="-3" r="15" fill="#F48FB1"/>
+                                    <circle cx="-4" cy="-6" r="1.8" fill="#FCE4EC"/>
+                                    <circle cx="5" cy="-4" r="1.8" fill="#FCE4EC"/>
+                                </g>
+                                <!-- Sobremesa no copinho com coração rosa -->
+                                <g transform="translate(318, 325)">
+                                    <polygon points="-16,-8 16,-8 12,22 -12,22" fill="#FFF8E1" stroke="#D7CCC8" stroke-width="1.5"/>
+                                    <rect x="-14" y="-2" width="28" height="8" fill="#4E342E"/>
+                                    <rect x="-13" y="10" width="26" height="8" fill="#3E2723"/>
+                                    <path d="M4,-18 C4,-23 11,-23 11,-18 C11,-13 4,-8 4,-8 C4,-8 -3,-13 -3,-18 C-3,-23 4,-23 4,-18 Z" fill="#E96A8D"/>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 2: SOBRE A CONFEITARIA (DIDÁTICA, DINÂMICA E ACOLHEDORA) -->
+    <section id="sobre" class="py-16 sm:py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-rosa-escuro">Nossa História & Propósito</span>
+                <h2 class="font-serifa text-3xl sm:text-4xl lg:text-5xl font-bold text-preto-elegante mt-2">
+                    Confeitaria artesanal feita com alma, sabor e afeto
+                </h2>
+                <p class="text-marrom-claro mt-4 text-base sm:text-lg leading-relaxed">
+                    Na <strong>Faby Fernandes Doces</strong>, acreditamos que cada sobremesa carrega o poder de reunir pessoas queridas ao redor da mesa. No Natal, transformamos ingredientes nobres em memórias doces que aquecem o coração.
+                </p>
+            </div>
+
+            <!-- 3 Pilares Interativos -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Pilar 1 -->
+                <div class="group bg-rosa-claro/40 hover:bg-rosa-claro rounded-3xl p-8 border border-rosa-suave/60 transition-all duration-300 hover:-translate-y-1.5 shadow-sm hover:shadow-xl">
+                    <div class="w-16 h-16 rounded-2xl bg-marrom-chocolate text-rosa-suave flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+                    <h3 class="font-serifa text-2xl font-bold text-preto-elegante mb-3">
+                        Produtos de Alta Qualidade
+                    </h3>
+                    <p class="text-marrom-intenso text-sm sm:text-base leading-relaxed">
+                        Trabalhamos rigorosamente com ingredientes frescos e selecionados: chocolates nobres, morangos colhidos no ponto ideal, creme de leite fresco e frutas naturais para garantir textura e sabor inigualáveis.
+                    </p>
+                </div>
+
+                <!-- Pilar 2 -->
+                <div class="group bg-preto-elegante text-white rounded-3xl p-8 border border-dourado-natal/40 transition-all duration-300 hover:-translate-y-1.5 shadow-lg hover:shadow-2xl relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-rosa-destaque/10 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+                    <div class="w-16 h-16 rounded-2xl bg-rosa-destaque text-preto-profundo flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                    </div>
+                    <h3 class="font-serifa text-2xl font-bold text-white mb-3">
+                        Feito com Amor e Carinho
+                    </h3>
+                    <p class="text-rosa-claro/90 text-sm sm:text-base leading-relaxed">
+                        Cada torta, pudim e bolo é produzido de forma 100% artesanal, sem pressa e com atenção aos mínimos detalhes na decoração, para que seu presente ou ceia encante primeiro pelos olhos e depois pelo paladar.
+                    </p>
+                </div>
+
+                <!-- Pilar 3 -->
+                <div class="group bg-rosa-claro/40 hover:bg-rosa-claro rounded-3xl p-8 border border-rosa-suave/60 transition-all duration-300 hover:-translate-y-1.5 shadow-sm hover:shadow-xl">
+                    <div class="w-16 h-16 rounded-2xl bg-marrom-chocolate text-rosa-suave flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-gifts"></i>
+                    </div>
+                    <h3 class="font-serifa text-2xl font-bold text-preto-elegante mb-3">
+                        Sob Medida para Sua Ceia
+                    </h3>
+                    <p class="text-marrom-intenso text-sm sm:text-base leading-relaxed">
+                        Pensamos em toda a família! Das clássicas tortas cremosas ao pudim tradicional e nossa opção <strong>Linha Fit</strong> (sem glúten, sem lactose e sem açúcar), todos podem celebrar juntos.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 3: CARDÁPIO INTERATIVO DE NATAL -->
+    <section id="cardapio" class="py-16 sm:py-24 bg-[#FAF4F6] border-y border-rosa-suave/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Cabeçalho do Cardápio -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                <div>
+                    <div class="inline-flex items-center gap-2 text-marrom-chocolate font-semibold text-xs uppercase tracking-widest mb-2">
+                        <i class="fa-solid fa-holly-berry text-rosa-escuro"></i>
+                        <span>Menu Oficial Faby Fernandes</span>
+                    </div>
+                    <h2 class="font-serifa text-3xl sm:text-5xl font-bold text-preto-elegante">
+                        Cardápio Especial de Natal
+                    </h2>
+                    <p class="text-marrom-claro mt-2 text-sm sm:text-base">
+                        Escolha suas sobremesas favoritas, adicione ao pedido e envie direto para o nosso WhatsApp.
+                    </p>
+                </div>
+
+                <!-- Botão Secundário para PDF no Cardápio -->
+                <button onclick="openPdfModal()" class="self-start md:self-end inline-flex items-center gap-2.5 px-5 py-3 rounded-full bg-white hover:bg-preto-elegante text-preto-elegante hover:text-white border border-marrom-chocolate/30 font-semibold text-sm shadow-sm transition cursor-pointer">
+                    <i class="fa-solid fa-file-pdf text-rosa-escuro"></i>
+                    <span>Abrir Versão PDF para Imprimir</span>
+                </button>
+            </div>
+
+            <!-- Filtros Interativos de Categoria -->
+            <div class="flex flex-wrap items-center gap-2.5 sm:gap-3 mb-10" role="tablist" aria-label="Filtrar categorias do cardápio">
+                <button onclick="filterMenu('Todos')" data-filter="Todos" class="filter-btn active px-5 py-2.5 rounded-full text-sm font-semibold transition cursor-pointer bg-preto-elegante text-white shadow-md">
+                    Todos os Doces (6)
+                </button>
+                <button onclick="filterMenu('Tortas')" data-filter="Tortas" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition cursor-pointer bg-white text-marrom-intenso hover:bg-rosa-suave/50 border border-rosa-suave">
+                    Tortas (4)
+                </button>
+                <button onclick="filterMenu('Sobremesa')" data-filter="Sobremesa" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition cursor-pointer bg-white text-marrom-intenso hover:bg-rosa-suave/50 border border-rosa-suave">
+                    Sobremesa (1)
+                </button>
+                <button onclick="filterMenu('Linha Fit')" data-filter="Linha Fit" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition cursor-pointer bg-white text-marrom-intenso hover:bg-rosa-suave/50 border border-rosa-suave">
+                    Linha Fit (1)
+                </button>
+            </div>
+
+            <!-- Grid de Produtos do Cardápio (Renderizado via JS com ilustrações fiéis às fotos) -->
+            <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Cards injetados dinamicamente -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SEÇÃO 4: PASSO A PASSO DIDÁTICO PARA ENCOMENDAR -->
+    <section id="como-pedir" class="py-16 sm:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-preto-elegante rounded-[2rem] p-8 sm:p-12 lg:p-16 text-white relative overflow-hidden shadow-2xl border border-dourado-natal/30">
+                <!-- Brilho decorativo -->
+                <div class="absolute -top-24 -right-24 w-72 h-72 bg-rosa-destaque/20 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-24 -left-24 w-72 h-72 bg-marrom-claro/30 rounded-full blur-3xl pointer-events-none"></div>
+
+                <div class="relative z-10 text-center max-w-2xl mx-auto mb-12">
+                    <span class="text-rosa-suave font-semibold text-xs uppercase tracking-[0.25em]">Simples, Rápido e Seguro</span>
+                    <h2 class="font-serifa text-3xl sm:text-4xl font-bold mt-2">
+                        Como garantir sua encomenda de Natal
+                    </h2>
+                </div>
+
+                <div class="relative z-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10">
+                        <span class="w-10 h-10 rounded-full bg-rosa-destaque text-preto-profundo font-bold flex items-center justify-center mb-4">1</span>
+                        <h3 class="font-serifa text-xl font-bold text-rosa-suave mb-2">Escolha os Doces</h3>
+                        <p class="text-sm text-gray-300">Navegue pelo cardápio acima e clique em <strong>"+ Adicionar ao Pedido"</strong> nas opções desejadas.</p>
+                    </div>
+                    <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10">
+                        <span class="w-10 h-10 rounded-full bg-rosa-destaque text-preto-profundo font-bold flex items-center justify-center mb-4">2</span>
+                        <h3 class="font-serifa text-xl font-bold text-rosa-suave mb-2">Revise o Carrinho</h3>
+                        <p class="text-sm text-gray-300">Ajuste as quantidades, informe seu nome e a data desejada para a retirada ou entrega.</p>
+                    </div>
+                    <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10">
+                        <span class="w-10 h-10 rounded-full bg-rosa-destaque text-preto-profundo font-bold flex items-center justify-center mb-4">3</span>
+                        <h3 class="font-serifa text-xl font-bold text-rosa-suave mb-2">Envie no WhatsApp</h3>
+                        <p class="text-sm text-gray-300">Com um clique, seu pedido já vai formatado direto para o WhatsApp <strong>(17) 99703-2063</strong>.</p>
+                    </div>
+                    <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10">
+                        <span class="w-10 h-10 rounded-full bg-dourado-natal text-preto-profundo font-bold flex items-center justify-center mb-4">4</span>
+                        <h3 class="font-serifa text-xl font-bold text-dourado-brilho mb-2">Celebre o Natal!</h3>
+                        <p class="text-sm text-gray-300">Produzimos tudo fresquinho com muito amor para brilhar na sua mesa de Natal.</p>
+                    </div>
+                </div>
+
+                <div class="relative z-10 mt-10 text-center">
+                    <a href="https://wa.me/5517997032063?text=Ol%C3%A1%20Faby!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20as%20encomendas%20de%20Natal." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-green-600 hover:bg-green-500 text-white font-bold text-base shadow-lg transition transform hover:scale-105">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                        <span>Falar Diretamente com a Faby no WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RODAPÉ ELEGANTE -->
+    <footer class="bg-marrom-intenso text-white pt-16 pb-24 sm:pb-12 border-t-4 border-rosa-destaque">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-white/15">
+                <!-- Coluna 1: Marca -->
+                <div>
+                    <div class="flex items-baseline gap-2">
+                        <span class="font-cursiva text-4xl text-white">Faby</span>
+                        <span class="font-cursiva text-4xl text-rosa-suave">Fernandes</span>
+                    </div>
+                    <p class="text-xs uppercase tracking-[0.25em] text-rosa-destaque font-semibold mb-4">• doces artesanais •</p>
+                    <p class="text-sm text-rosa-claro/80 leading-relaxed">
+                        Confeitaria artesanal feita com carinho, ingredientes nobres e dedicação em cada detalhe. Desejamos a você e sua família um Feliz Natal repleto de doçura!
+                    </p>
+                </div>
+
+                <!-- Coluna 2: Links Rápidos -->
+                <div>
+                    <h4 class="font-serifa text-lg font-bold text-rosa-suave mb-4">Navegação</h4>
+                    <ul class="space-y-2.5 text-sm text-rosa-claro/80">
+                        <li><a href="#inicio" class="hover:text-white transition">Início</a></li>
+                        <li><a href="#sobre" class="hover:text-white transition">Sobre a Confeitaria</a></li>
+                        <li><a href="#cardapio" class="hover:text-white transition">Cardápio de Natal</a></li>
+                        <li>
+                            <button onclick="openPdfModal()" class="hover:text-white transition cursor-pointer flex items-center gap-2">
+                                <i class="fa-solid fa-file-pdf text-rosa-destaque"></i> Baixar Cardápio em PDF
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 3: Contato & Encomendas -->
+                <div>
+                    <h4 class="font-serifa text-lg font-bold text-rosa-suave mb-4">Encomendas & Contato</h4>
+                    <p class="text-sm text-rosa-claro/80 mb-4">
+                        Gostou? Peça já o seu! Atendimento personalizado pelo WhatsApp:
+                    </p>
+                    <a href="https://wa.me/5517997032063?text=Ol%C3%A1%20Faby%20Fernandes!%20Gostaria%20de%20fazer%20uma%20encomenda%20de%20Natal." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 px-5 py-3 rounded-2xl bg-rosa-claro text-marrom-intenso font-bold text-base hover:bg-white transition shadow-md">
+                        <i class="fa-brands fa-whatsapp text-green-600 text-xl"></i>
+                        <span>(17) 99703-2063</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-rosa-claro/60">
+                <p>© 2026 Faby Fernandes Doces. Todos os direitos reservados.</p>
+                <p class="flex items-center gap-1.5">
+                    Feito com <i class="fa-solid fa-heart text-rosa-destaque"></i> para o seu Natal.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BARRA FLUTUANTE DE RESUMO DO PEDIDO (Aparece quando há itens no carrinho) -->
+    <div id="floating-order-bar" class="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-24 sm:w-96 z-40 transform translate-y-32 opacity-0 pointer-events-none transition-all duration-300">
+        <div class="bg-preto-elegante text-white rounded-2xl p-4 shadow-2xl border border-dourado-natal/50 flex items-center justify-between gap-4">
+            <div>
+                <p class="text-xs text-rosa-suave font-medium"><span id="bar-item-count">0</span> item(ns) no pedido</p>
+                <p class="text-lg font-bold text-white" id="bar-total-price">R$ 0,00</p>
+            </div>
+            <button onclick="toggleCartDrawer()" class="px-4 py-2.5 rounded-xl bg-rosa-destaque hover:bg-rosa-suave text-preto-profundo font-bold text-sm transition cursor-pointer shadow">
+                Finalizar Pedido <i class="fa-solid fa-arrow-right ml-1"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- BOTÃO FLUTUANTE FIXO WHATSAPP -->
+    <a href="https://wa.me/5517997032063?text=Ol%C3%A1%20Faby%20Fernandes!%20Gostaria%20de%20encomendar%20doces%20para%20o%20Natal." target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp (17) 99703-2063" class="fixed bottom-4 right-4 z-40 w-14 h-14 rounded-full bg-green-600 hover:bg-green-500 text-white shadow-2xl flex items-center justify-center text-3xl transition transform hover:scale-110 ring-4 ring-white">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- GAVETA INTERATIVA DE CARRINHO / SIMULADOR DE ENCOMENDA -->
+    <div id="cart-drawer-overlay" onclick="toggleCartDrawer()" class="fixed inset-0 bg-black/60 backdrop-blur-xs z-50 hidden opacity-0 transition-opacity duration-300"></div>
+    <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+        <!-- Header da Gaveta -->
+        <div class="p-6 bg-rosa-claro border-b border-rosa-suave flex items-center justify-between">
+            <div>
+                <h3 class="font-serifa text-2xl font-bold text-marrom-intenso">Sua Encomenda de Natal</h3>
+                <p class="text-xs text-marrom-claro">Monte seu pedido e envie pelo WhatsApp</p>
+            </div>
+            <button onclick="toggleCartDrawer()" class="w-10 h-10 rounded-full bg-white text-preto-elegante hover:bg-marrom-chocolate hover:text-white flex items-center justify-center transition cursor-pointer">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+        </div>
+
+        <!-- Lista de Itens Selecionados -->
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
+            <!-- Itens renderizados dinamicamente -->
+        </div>
+
+        <!-- Formulário Rápido & Checkout WhatsApp -->
+        <div class="p-6 bg-[#FAF4F6] border-t border-rosa-suave space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                    <label for="customer-name" class="block text-xs font-semibold text-marrom-intenso mb-1">Seu Nome</label>
+                    <input type="text" id="customer-name" placeholder="Ex: Maria Silva" class="w-full px-3.5 py-2 rounded-xl bg-white border border-rosa-suave text-sm focus:outline-none focus:border-marrom-chocolate">
+                </div>
+                <div>
+                    <label for="delivery-date" class="block text-xs font-semibold text-marrom-intenso mb-1">Data para Retirada/Entrega</label>
+                    <input type="text" id="delivery-date" placeholder="Ex: 24/12 às 15h" class="w-full px-3.5 py-2 rounded-xl bg-white border border-rosa-suave text-sm focus:outline-none focus:border-marrom-chocolate">
+                </div>
+            </div>
+
+            <div class="flex items-center justify-between pt-2 border-t border-rosa-suave/60">
+                <span class="text-sm font-semibold text-marrom-intenso">Total Estimado:</span>
+                <span id="drawer-total-price" class="text-2xl font-bold text-preto-elegante">R$ 0,00</span>
+            </div>
+
+            <button onclick="sendOrderToWhatsApp()" class="w-full py-4 rounded-2xl bg-green-600 hover:bg-green-500 text-white font-bold text-base shadow-lg flex items-center justify-center gap-2.5 transition cursor-pointer">
+                <i class="fa-brands fa-whatsapp text-xl"></i>
+                <span>Enviar Pedido pelo WhatsApp</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- MODAL ELEGANTE DE PRÉ-VISUALIZAÇÃO E DOWNLOAD EM PDF -->
+    <div id="pdf-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-3 sm:p-6 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl border border-dourado-natal/50 my-auto">
+            <!-- Barra de Controles do Modal (Não sai na impressão) -->
+            <div class="no-print bg-rosa-claro px-6 py-4 flex flex-wrap items-center justify-between gap-3 border-b border-rosa-suave">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-file-pdf text-rosa-escuro text-xl"></i>
+                    <span class="font-serifa font-bold text-marrom-intenso text-lg">Cardápio Oficial em PDF</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button onclick="window.print()" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-marrom-chocolate hover:bg-marrom-intenso text-white font-semibold text-sm shadow transition cursor-pointer">
+                        <i class="fa-solid fa-download"></i>
+                        <span>Salvar como PDF / Imprimir</span>
+                    </button>
+                    <button onclick="closePdfModal()" class="w-9 h-9 rounded-full bg-white text-preto-elegante hover:bg-preto-elegante hover:text-white flex items-center justify-center transition cursor-pointer">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Área Formatada do Cardápio (Estilo fiel ao cardápio oficial escuro + rosa claro + dourado) -->
+            <div id="pdf-printable-area" class="bg-preto-elegante text-white p-6 sm:p-10 relative">
+                <!-- Cabeçalho do Cardápio Impresso -->
+                <div class="text-center border-b border-dourado-natal/30 pb-6 mb-6">
+                    <p class="font-cursiva text-5xl sm:text-6xl text-rosa-suave leading-none">Cardápio Especial de Natal</p>
+                    <p class="font-serifa text-xl text-dourado-brilho tracking-wide mt-1">Faby Fernandes • Doces Artesanais</p>
+                </div>
+
+                <!-- Seção Tortas -->
+                <div class="mb-6">
+                    <h4 class="font-cursiva text-3xl text-rosa-destaque mb-3 border-b border-white/10 pb-1">Tortas Artesanais</h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+                        <div class="bg-white/5 p-3.5 rounded-xl border border-white/10">
+                            <div class="flex justify-between font-bold text-dourado-brilho">
+                                <span>TORTA HOLANDESA</span>
+                                <span>R$ 130,00</span>
+                            </div>
+                            <p class="text-gray-300 text-xs mt-1">Creme branco aveludado, base crocante de biscoito e cobertura de chocolate.</p>
+                        </div>
+                        <div class="bg-white/5 p-3.5 rounded-xl border border-white/10">
+                            <div class="flex justify-between font-bold text-dourado-brilho">
+                                <span>TORTA DE MORANGO</span>
+                                <span>R$ 120,00</span>
+                            </div>
+                            <p class="text-gray-300 text-xs mt-1">Combinação delicada de creme suave com morangos fresquinhos.</p>
+                        </div>
+                        <div class="bg-white/5 p-3.5 rounded-xl border border-white/10">
+                            <div class="flex justify-between font-bold text-dourado-brilho">
+                                <span>TORTA DE LIMÃO</span>
+                                <span>R$ 110,00</span>
+                            </div>
+                            <p class="text-gray-300 text-xs mt-1">Recheio cremoso de limão, com sabor cítrico e refrescante.</p>
+                        </div>
+                        <div class="bg-white/5 p-3.5 rounded-xl border border-white/10">
+                            <div class="flex justify-between font-bold text-dourado-brilho">
+                                <span>TORTA DE MARACUJÁ</span>
+                                <span>R$ 110,00</span>
+                            </div>
+                            <p class="text-gray-300 text-xs mt-1">Recheio cremoso de maracujá, com um toque tropical e levemente azedinho.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Seção Sobremesa & Linha Fit -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
+                    <div>
+                        <h4 class="font-cursiva text-3xl text-rosa-destaque mb-3 border-b border-white/10 pb-1">Sobremesa</h4>
+                        <div class="bg-white/5 p-3.5 rounded-xl border border-white/10 text-sm">
+                            <div class="flex justify-between font-bold text-dourado-brilho">
+                                <span>PUDIM</span>
+                                <span>R$ 45,00</span>
+                            </div>
+                            <p class="text-gray-300 text-xs mt-1">Clássico pudim cremoso, com textura macia e calda de caramelo.</p>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-cursiva text-3xl text-rosa-destaque mb-3 border-b border-white/10 pb-1">Linha Fit</h4>
+                        <div class="bg-white/5 p-3.5 rounded-xl border border-white/10 text-sm">
+                            <div class="flex justify-between font-bold text-dourado-brilho">
+                                <span>BOLO DE BANANA FIT</span>
+                                <span>R$ 45,00</span>
+                            </div>
+                            <p class="text-gray-300 text-xs mt-1">Uma opção leve e saborosa, sem lactose, sem adição de açúcar e sem glúten.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rodapé do PDF -->
+                <div class="bg-rosa-suave text-preto-profundo rounded-2xl p-4 text-center">
+                    <p class="font-serifa font-bold text-sm uppercase tracking-wider">Gostou? Peça já o seu!</p>
+                    <p class="text-2xl font-extrabold mt-0.5 flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-green-700"></i> (17) 99703-2063
+                    </p>
+                    <p class="text-[11px] text-marrom-intenso mt-1">Produtos de alta qualidade feitos com amor e carinho • Feliz Natal!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NOTIFICAÇÃO TOAST (Substitui qualquer alert()) -->
+    <div id="toast-notification" class="fixed top-24 right-4 z-50 transform translate-x-full opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-marrom-intenso text-white px-5 py-3.5 rounded-2xl shadow-xl border border-rosa-destaque/40 flex items-center gap-3">
+            <i class="fa-solid fa-circle-check text-rosa-suave text-lg"></i>
+            <span id="toast-message" class="text-sm font-medium">Item adicionado ao pedido!</span>
+        </div>
+    </div>
+
+    <script>
+        // ==========================================
+        // 1. DADOS EXATOS DO CARDÁPIO FABY FERNANDES
+        // ==========================================
+        const menuItems = [
+            {
+                id: 'torta-holandesa',
+                name: 'Torta Holandesa',
+                category: 'Tortas',
+                price: 130.00,
+                badge: 'Clássica & Irresistível',
+                description: 'Creme branco aveludado, base crocante de biscoito e cobertura de chocolate.',
+                illustrationType: 'holandesa'
+            },
+            {
+                id: 'torta-morango',
+                name: 'Torta de Morango',
+                category: 'Tortas',
+                price: 120.00,
+                badge: 'Favorita do Natal',
+                description: 'Combinação delicada de creme suave com morangos fresquinhos.',
+                illustrationType: 'morango'
+            },
+            {
+                id: 'torta-limao',
+                name: 'Torta de Limão',
+                category: 'Tortas',
+                price: 110.00,
+                badge: 'Cítrica & Refrescante',
+                description: 'Recheio cremoso de limão, com sabor cítrico e refrescante.',
+                illustrationType: 'limao'
+            },
+            {
+                id: 'torta-maracuja',
+                name: 'Torta de Maracujá',
+                category: 'Tortas',
+                price: 110.00,
+                badge: 'Toque Tropical',
+                description: 'Recheio cremoso de maracujá, com um toque tropical e levemente azedinho.',
+                illustrationType: 'maracuja'
+            },
+            {
+                id: 'pudim',
+                name: 'Pudim',
+                category: 'Sobremesa',
+                price: 45.00,
+                badge: 'Receita Tradicional',
+                description: 'Clássico pudim cremoso, com textura macia e calda de caramelo.',
+                illustrationType: 'pudim'
+            },
+            {
+                id: 'bolo-banana-fit',
+                name: 'Bolo de Banana Fit',
+                category: 'Linha Fit',
+                price: 45.00,
+                badge: 'Zero Açúcar • Sem Glúten/Lactose',
+                description: 'Uma opção leve e saborosa, sem lactose, sem adição de açúcar e sem glúten.',
+                illustrationType: 'banana'
+            }
+        ];
+
+        // Estado do Carrinho
+        let cart = {};
+
+        // ==========================================
+        // 2. ILUSTRAÇÕES VETORIAIS RICAS DOS DOCES
+        // (Baseadas fielmente nas fotos reais enviadas)
+        // ==========================================
+        function getDessertSVG(type) {
+            const basePlate = `
+                <ellipse cx="160" cy="182" rx="125" ry="18" fill="#E0D6D1"/>
+                <ellipse cx="160" cy="178" rx="120" ry="15" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1.5"/>
+            `;
+
+            switch (type) {
+                case 'holandesa':
+                    return `
+                    <svg viewBox="0 0 320 210" class="w-full h-48 object-contain drop-shadow-md">
+                        ${basePlate}
+                        <!-- Base crocante de biscoito -->
+                        <path d="M55,145 L265,145 L258,172 Q160,185 62,172 Z" fill="#C68B59"/>
+                        <!-- Recheio creme branco aveludado -->
+                        <path d="M55,105 L265,105 L265,148 Q160,160 55,148 Z" fill="#FFF8E7"/>
+                        <!-- Cobertura de chocolate brilhante -->
+                        <ellipse cx="160" cy="105" rx="105" ry="26" fill="#3E2723"/>
+                        <path d="M90,102 Q160,85 230,102" fill="none" stroke="#5D4037" stroke-width="4" stroke-linecap="round"/>
+                        <!-- Biscoitos redondos banhados no chocolate ao redor -->
+                        <g fill="#4E342E" stroke="#D7A86E" stroke-width="2.5">
+                            <ellipse cx="62" cy="138" rx="13" ry="22"/>
+                            <ellipse cx="88" cy="148" rx="15" ry="23"/>
+                            <ellipse cx="122" cy="154" rx="16" ry="24"/>
+                            <ellipse cx="160" cy="156" rx="16" ry="24"/>
+                            <ellipse cx="198" cy="154" rx="16" ry="24"/>
+                            <ellipse cx="232" cy="148" rx="15" ry="23"/>
+                            <ellipse cx="258" cy="138" rx="13" ry="22"/>
+                        </g>
+                        <!-- Detalhe quadriculado nos biscoitos -->
+                        <g stroke="#3E2723" stroke-width="1.2">
+                            <line x1="152" y1="145" x2="168" y2="145"/><line x1="150" y1="155" x2="170" y2="155"/><line x1="152" y1="165" x2="168" y2="165"/>
+                            <line x1="114" y1="145" x2="130" y2="145"/><line x1="112" y1="155" x2="132" y2="155"/>
+                            <line x1="190" y1="145" x2="206" y2="145"/><line x1="188" y1="155" x2="208" y2="155"/>
+                        </g>
+                    </svg>`;
+
+                case 'morango':
+                    return `
+                    <svg viewBox="0 0 320 210" class="w-full h-48 object-contain drop-shadow-md">
+                        ${basePlate}
+                        <!-- Casquinha canelada dourada -->
+                        <path d="M52,115 L268,115 L256,170 Q160,185 64,170 Z" fill="#D49A6A" stroke="#B87D4B" stroke-width="2"/>
+                        <!-- Creme suave -->
+                        <ellipse cx="160" cy="115" rx="106" ry="26" fill="#FFFDF5"/>
+                        <!-- Morangos fresquinhos fatiados ao redor e no centro -->
+                        <g fill="#E53935" stroke="#B71C1C" stroke-width="1">
+                            <path d="M75,112 C75,100 92,100 92,112 C92,120 83,124 83,124 C83,124 75,120 75,112 Z"/>
+                            <path d="M105,122 C105,110 124,110 124,122 C124,130 114,135 114,135 C114,135 105,130 105,122 Z"/>
+                            <path d="M148,126 C148,113 170,113 170,126 C170,135 159,140 159,140 C159,140 148,135 148,126 Z"/>
+                            <path d="M194,122 C194,110 213,110 213,122 C213,130 203,135 203,135 C203,135 194,130 194,122 Z"/>
+                            <path d="M228,112 C228,100 245,100 245,112 C245,120 236,124 236,124 C236,124 228,120 228,112 Z"/>
+                            <!-- Morangos centrais -->
+                            <path d="M142,104 C142,92 162,92 162,104 C162,112 152,116 152,116 Z"/>
+                            <path d="M164,102 C164,90 182,90 182,102 C182,110 173,114 173,114 Z"/>
+                        </g>
+                        <!-- Folhinhas verdes frescas -->
+                        <path d="M155,95 Q162,86 170,95 Q162,99 155,95 Z" fill="#2E7D32"/>
+                        <path d="M135,118 Q142,112 148,118 Q142,122 135,118 Z" fill="#388E3C"/>
+                    </svg>`;
+
+                case 'limao':
+                    return `
+                    <svg viewBox="0 0 320 210" class="w-full h-48 object-contain drop-shadow-md">
+                        ${basePlate}
+                        <!-- Casquinha canelada -->
+                        <path d="M52,118 L268,118 L256,170 Q160,185 64,170 Z" fill="#D49A6A" stroke="#B87D4B" stroke-width="2"/>
+                        <!-- Recheio cremoso de limão -->
+                        <ellipse cx="160" cy="118" rx="106" ry="25" fill="#F4F9D2"/>
+                        <!-- Merengue branco com picos suaves -->
+                        <path d="M62,116 Q80,92 105,108 Q130,86 160,104 Q190,85 215,108 Q240,92 258,116 Q160,136 62,116 Z" fill="#FFFFFF" stroke="#F0F0F0" stroke-width="1.5"/>
+                        <path d="M95,105 Q125,82 155,98 Q185,80 222,105" fill="none" stroke="#EAEAEA" stroke-width="2"/>
+                        <!-- Rodela de limão e raspas verdes -->
+                        <circle cx="205" cy="96" r="12" fill="#8BC34A" stroke="#558B2F" stroke-width="2"/>
+                        <circle cx="205" cy="96" r="9" fill="#DCEDC8"/>
+                        <g stroke="#558B2F" stroke-width="2" stroke-linecap="round">
+                            <line x1="120" y1="106" x2="126" y2="108"/>
+                            <line x1="150" y1="100" x2="157" y2="103"/>
+                            <line x1="175" y1="110" x2="182" y2="108"/>
+                            <line x1="138" y1="115" x2="145" y2="114"/>
+                        </g>
+                    </svg>`;
+
+                case 'maracuja':
+                    return `
+                    <svg viewBox="0 0 320 210" class="w-full h-48 object-contain drop-shadow-md">
+                        ${basePlate}
+                        <!-- Casquinha canelada -->
+                        <path d="M52,116 L268,116 L256,170 Q160,185 64,170 Z" fill="#D49A6A" stroke="#B87D4B" stroke-width="2"/>
+                        <!-- Creme de maracujá -->
+                        <ellipse cx="160" cy="116" rx="106" ry="26" fill="#FFF3B0"/>
+                        <!-- Calda brilhante de maracujá -->
+                        <ellipse cx="160" cy="114" rx="94" ry="21" fill="#FBC02D" opacity="0.85"/>
+                        <!-- Sementinhas de maracujá -->
+                        <g fill="#3E2723">
+                            <ellipse cx="115" cy="110" rx="2.5" ry="1.5"/><ellipse cx="135" cy="118" rx="2.5" ry="1.5"/>
+                            <ellipse cx="155" cy="108" rx="2.5" ry="1.5"/><ellipse cx="175" cy="119" rx="2.5" ry="1.5"/>
+                            <ellipse cx="198" cy="111" rx="2.5" ry="1.5"/><ellipse cx="145" cy="124" rx="2.5" ry="1.5"/>
+                            <ellipse cx="182" cy="106" rx="2.5" ry="1.5"/><ellipse cx="125" cy="105" rx="2.5" ry="1.5"/>
+                            <ellipse cx="165" cy="114" rx="2.5" ry="1.5"/><ellipse cx="210" cy="118" rx="2.5" ry="1.5"/>
+                        </g>
+                    </svg>`;
+
+                case 'pudim':
+                    return `
+                    <svg viewBox="0 0 320 210" class="w-full h-48 object-contain drop-shadow-md">
+                        ${basePlate}
+                        <!-- Calda de caramelo escorrendo no prato -->
+                        <ellipse cx="160" cy="173" rx="105" ry="14" fill="#B85D19" opacity="0.85"/>
+                        <!-- Corpo do pudim cremoso -->
+                        <path d="M78,108 L242,108 L254,166 Q160,180 66,166 Z" fill="#FFE082"/>
+                        <!-- Topo caramelizado -->
+                        <ellipse cx="160" cy="108" rx="82" ry="22" fill="#D97724"/>
+                        <!-- Furo central do pudim -->
+                        <ellipse cx="160" cy="108" rx="26" ry="8" fill="#8D4004"/>
+                        <!-- Calda brilhante escorrendo nas laterais -->
+                        <path d="M82,112 Q95,135 90,165 M120,124 Q128,145 124,170 M195,124 Q202,148 198,170 M235,112 Q242,135 238,165" stroke="#C86414" stroke-width="5" stroke-linecap="round" fill="none"/>
+                    </svg>`;
+
+                case 'banana':
+                    return `
+                    <svg viewBox="0 0 320 210" class="w-full h-48 object-contain drop-shadow-md">
+                        ${basePlate}
+                        <!-- Corpo fofinho do bolo integral de banana -->
+                        <path d="M68,115 L252,115 L258,166 Q160,182 62,166 Z" fill="#A1663A"/>
+                        <!-- Topo dourado do bolo -->
+                        <ellipse cx="160" cy="115" rx="92" ry="25" fill="#B97A45"/>
+                        <!-- Furo central -->
+                        <ellipse cx="160" cy="115" rx="25" ry="8" fill="#6D4122"/>
+                        <!-- Rodelas de banana caramelizadas no topo -->
+                        <g fill="#F5E6AB" stroke="#8D5B34" stroke-width="1.5">
+                            <ellipse cx="95" cy="112" rx="11" ry="6"/>
+                            <ellipse cx="122" cy="123" rx="12" ry="6.5"/>
+                            <ellipse cx="160" cy="128" rx="12" ry="6.5"/>
+                            <ellipse cx="198" cy="123" rx="12" ry="6.5"/>
+                            <ellipse cx="225" cy="112" rx="11" ry="6"/>
+                            <ellipse cx="130" cy="102" rx="10" ry="5"/>
+                            <ellipse cx="190" cy="102" rx="10" ry="5"/>
+                        </g>
+                    </svg>`;
+            }
+        }
+
+        // ==========================================
+        // 3. RENDERIZAÇÃO DO CARDÁPIO E FILTROS
+        // ==========================================
+        function formatCurrency(value) {
+            return value.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+        }
+
+        function renderMenu(filter = 'Todos') {
+            const grid = document.getElementById('menu-grid');
+            const filtered = filter === 'Todos'
+                ? menuItems
+                : menuItems.filter(item => item.category === filter);
+
+            grid.innerHTML = filtered.map(item => {
+                const qtyInCart = cart[item.id] ? cart[item.id].qty : 0;
+                return `
+                <article class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl border border-rosa-suave/60 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 group">
+                    <div>
+                        <!-- Área Visual do Doce -->
+                        <div class="relative bg-gradient-to-b from-rosa-claro/70 to-[#FFF9FB] pt-6 pb-2 px-4 flex flex-col items-center justify-center border-b border-rosa-claro">
+                            <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider ${item.category === 'Linha Fit' ? 'bg-green-100 text-green-800' : 'bg-marrom-chocolate text-rosa-suave'}">
+                                ${item.category}
+                            </span>
+                            <span class="absolute top-4 right-4 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-white/90 text-marrom-intenso shadow-xs">
+                                ${item.badge}
+                            </span>
+                            <div class="transform group-hover:scale-105 transition duration-300 w-full">
+                                ${getDessertSVG(item.illustrationType)}
+                            </div>
+                        </div>
+
+                        <!-- Conteúdo Textual -->
+                        <div class="p-6 pb-4">
+                            <div class="flex items-start justify-between gap-2 mb-2">
+                                <h3 class="font-serifa text-2xl font-bold text-preto-elegante group-hover:text-marrom-chocolate transition">
+                                    ${item.name}
+                                </h3>
+                            </div>
+                            <p class="text-sm text-marrom-claro leading-relaxed">
+                                ${item.description}
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Preço e Botão Interativo -->
+                    <div class="px-6 pb-6 pt-2 flex items-center justify-between gap-3">
+                        <div>
+                            <span class="block text-[11px] uppercase tracking-wider text-gray-400 font-semibold">Valor</span>
+                            <span class="text-2xl font-extrabold text-marrom-intenso">${formatCurrency(item.price)}</span>
+                        </div>
+
+                        ${qtyInCart === 0 ? `
+                            <button onclick="addToCart('${item.id}')" class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-rosa-claro hover:bg-marrom-chocolate text-marrom-intenso hover:text-white font-bold text-sm border border-rosa-destaque/50 hover:border-marrom-chocolate transition cursor-pointer shadow-xs">
+                                <i class="fa-solid fa-plus"></i>
+                                <span>Adicionar</span>
+                            </button>
+                        ` : `
+                            <div class="inline-flex items-center gap-3 bg-preto-elegante text-white px-3 py-2 rounded-full shadow">
+                                <button onclick="updateQty('${item.id}', -1)" class="w-7 h-7 rounded-full bg-white/15 hover:bg-rosa-destaque hover:text-preto-profundo flex items-center justify-center transition cursor-pointer" aria-label="Diminuir quantidade">
+                                    <i class="fa-solid fa-minus text-xs"></i>
+                                </button>
+                                <span class="font-bold text-sm min-w-[1.2rem] text-center">${qtyInCart}</span>
+                                <button onclick="updateQty('${item.id}', 1)" class="w-7 h-7 rounded-full bg-rosa-destaque text-preto-profundo hover:bg-rosa-suave flex items-center justify-center transition cursor-pointer" aria-label="Aumentar quantidade">
+                                    <i class="fa-solid fa-plus text-xs"></i>
+                                </button>
+                            </div>
+                        `}
+                    </div>
+                </article>
+                `;
+            }).join('');
+        }
+
+        let currentFilter = 'Todos';
+        function filterMenu(category) {
+            currentFilter = category;
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                if (btn.dataset.filter === category) {
+                    btn.className = 'filter-btn active px-5 py-2.5 rounded-full text-sm font-semibold transition cursor-pointer bg-preto-elegante text-white shadow-md';
+                } else {
+                    btn.className = 'filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition cursor-pointer bg-white text-marrom-intenso hover:bg-rosa-suave/50 border border-rosa-suave';
+                }
+            });
+            renderMenu(category);
+        }
+
+        // ==========================================
+        // 4. LÓGICA DO CARRINHO & WHATSAPP
+        // ==========================================
+        function addToCart(id) {
+            const product = menuItems.find(p => p.id === id);
+            if (!product) return;
+
+            if (cart[id]) {
+                cart[id].qty += 1;
+            } else {
+                cart[id] = { ...product, qty: 1 };
+            }
+            updateCartUI();
+            renderMenu(currentFilter);
+            showToast(`${product.name} adicionado ao seu pedido!`);
+        }
+
+        function updateQty(id, delta) {
+            if (!cart[id]) return;
+            cart[id].qty += delta;
+            if (cart[id].qty <= 0) {
+                delete cart[id];
+            }
+            updateCartUI();
+            renderMenu(currentFilter);
+        }
+
+        function updateCartUI() {
+            const items = Object.values(cart);
+            const totalCount = items.reduce((acc, item) => acc + item.qty, 0);
+            const totalPrice = items.reduce((acc, item) => acc + (item.price * item.qty), 0);
+
+            // Atualizar badges e totais
+            document.getElementById('header-cart-badge').textContent = totalCount;
+            document.getElementById('bar-item-count').textContent = totalCount;
+            document.getElementById('bar-total-price').textContent = formatCurrency(totalPrice);
+            document.getElementById('drawer-total-price').textContent = formatCurrency(totalPrice);
+
+            // Mostrar/Esconder barra flutuante inferior
+            const floatingBar = document.getElementById('floating-order-bar');
+            if (totalCount > 0) {
+                floatingBar.classList.remove('translate-y-32', 'opacity-0', 'pointer-events-none');
+            } else {
+                floatingBar.classList.add('translate-y-32', 'opacity-0', 'pointer-events-none');
+            }
+
+            // Renderizar itens dentro da gaveta
+            const container = document.getElementById('cart-items-container');
+            if (items.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-12 space-y-3">
+                        <div class="w-16 h-16 rounded-full bg-rosa-claro text-marrom-chocolate flex items-center justify-center mx-auto text-2xl">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </div>
+                        <p class="font-serifa text-xl font-bold text-preto-elegante">Seu pedido está vazio</p>
+                        <p class="text-sm text-marrom-claro">Explore nosso Cardápio de Natal e adicione suas sobremesas favoritas.</p>
+                    </div>
+                `;
+            } else {
+                container.innerHTML = items.map(item => `
+                    <div class="flex items-center justify-between gap-3 bg-[#FAF4F6] p-3.5 rounded-2xl border border-rosa-suave/60">
+                        <div class="flex-1">
+                            <h4 class="font-serifa font-bold text-preto-elegante text-base">${item.name}</h4>
+                            <p class="text-xs text-marrom-claro">${formatCurrency(item.price)} cada</p>
+                            <p class="text-sm font-bold text-marrom-intenso mt-1">Subtotal: ${formatCurrency(item.price * item.qty)}</p>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white px-2.5 py-1.5 rounded-full border border-rosa-suave">
+                            <button onclick="updateQty('${item.id}', -1)" class="w-6 h-6 rounded-full bg-rosa-claro text-marrom-intenso hover:bg-marrom-chocolate hover:text-white flex items-center justify-center text-xs transition cursor-pointer">
+                                <i class="fa-solid fa-minus"></i>
+                            </button>
+                            <span class="font-bold text-sm min-w-[1.2rem] text-center">${item.qty}</span>
+                            <button onclick="updateQty('${item.id}', 1)" class="w-6 h-6 rounded-full bg-rosa-claro text-marrom-intenso hover:bg-marrom-chocolate hover:text-white flex items-center justify-center text-xs transition cursor-pointer">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                `).join('');
+            }
+        }
+
+        function toggleCartDrawer() {
+            const drawer = document.getElementById('cart-drawer');
+            const overlay = document.getElementById('cart-drawer-overlay');
+            const isClosed = drawer.classList.contains('translate-x-full');
+
+            if (isClosed) {
+                overlay.classList.remove('hidden');
+                setTimeout(() => overlay.classList.remove('opacity-0'), 10);
+                drawer.classList.remove('translate-x-full');
+            } else {
+                overlay.classList.add('opacity-0');
+                drawer.classList.add('translate-x-full');
+                setTimeout(() => overlay.classList.add('hidden'), 300);
+            }
+        }
+
+        function sendOrderToWhatsApp() {
+            const items = Object.values(cart);
+            const phone = '5517997032063';
+
+            if (items.length === 0) {
+                showToast('Adicione pelo menos um doce ao pedido antes de enviar!');
+                return;
+            }
+
+            const customerName = document.getElementById('customer-name').value.trim();
+            const deliveryDate = document.getElementById('delivery-date').value.trim();
+            const totalPrice = items.reduce((acc, item) => acc + (item.price * item.qty), 0);
+
+            let message = `🎄 *ENCOMENDA DE NATAL - FABY FERNANDES DOCES* 🎄\n\n`;
+            if (customerName) message += `👤 *Cliente:* ${customerName}\n`;
+            if (deliveryDate) message += `📅 *Data/Horário:* ${deliveryDate}\n`;
+            message += `\n🍰 *Itens do Pedido:*\n`;
+
+            items.forEach(item => {
+                message += `• ${item.qty}x ${item.name} — ${formatCurrency(item.price * item.qty)}\n`;
+            });
+
+            message += `\n💰 *Total Estimado:* ${formatCurrency(totalPrice)}\n\n`;
+            message += `Gostaria de confirmar a disponibilidade para essa data! ✨`;
+
+            const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank', 'noopener,noreferrer');
+        }
+
+        // ==========================================
+        // 5. MODAL PDF & NOTIFICAÇÕES E FLOCOS DE NEVE
+        // ==========================================
+        function openPdfModal() {
+            const modal = document.getElementById('pdf-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closePdfModal() {
+            const modal = document.getElementById('pdf-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        let toastTimeout;
+        function showToast(msg) {
+            const toast = document.getElementById('toast-notification');
+            document.getElementById('toast-message').textContent = msg;
+            toast.classList.remove('translate-x-full', 'opacity-0');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('translate-x-full', 'opacity-0');
+            }, 3000);
+        }
+
+        // Gerar partículas suaves de neve/brilho natalino
+        function createSnowflakes() {
+            const container = document.getElementById('snow-container');
+            const symbols = ['❄', '✦', '•'];
+            const count = 18;
+
+            for (let i = 0; i < count; i++) {
+                const flake = document.createElement('span');
+                flake.className = 'snowflake';
+                flake.textContent = symbols[i % symbols.length];
+                flake.style.left = `${Math.random() * 100}vw`;
+                flake.style.fontSize = `${Math.random() * 10 + 10}px`;
+                flake.style.color = i % 2 === 0 ? '#F48FB1' : '#D4AF37';
+                flake.style.animationDuration = `${Math.random() * 10 + 10}s`;
+                flake.style.animationDelay = `${Math.random() * 8}s`;
+                container.appendChild(flake);
+            }
+        }
+
+        // Inicialização
+        window.addEventListener('DOMContentLoaded', () => {
+            renderMenu('Todos');
+            updateCartUI();
+            createSnowflakes();
+        });
+    </script>
+</body>
+</html>
