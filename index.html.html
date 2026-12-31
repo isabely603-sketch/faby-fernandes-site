@@ -820,57 +820,20 @@
 
             switch (type) {
                 case 'holandesa':
-                    return `
-                    <svg viewBox="0 0 320 210" class="w-full h-48 object-contain drop-shadow-md">
-                        ${basePlate}
-                        <!-- Base crocante de biscoito -->
-                        <path d="M55,145 L265,145 L258,172 Q160,185 62,172 Z" fill="#C68B59"/>
-                        <!-- Recheio creme branco aveludado -->
-                        <path d="M55,105 L265,105 L265,148 Q160,160 55,148 Z" fill="#FFF8E7"/>
-                        <!-- Cobertura de chocolate brilhante -->
-                        <ellipse cx="160" cy="105" rx="105" ry="26" fill="#3E2723"/>
-                        <path d="M90,102 Q160,85 230,102" fill="none" stroke="#5D4037" stroke-width="4" stroke-linecap="round"/>
-                        <!-- Biscoitos redondos banhados no chocolate ao redor -->
-                        <g fill="#4E342E" stroke="#D7A86E" stroke-width="2.5">
-                            <ellipse cx="62" cy="138" rx="13" ry="22"/>
-                            <ellipse cx="88" cy="148" rx="15" ry="23"/>
-                            <ellipse cx="122" cy="154" rx="16" ry="24"/>
-                            <ellipse cx="160" cy="156" rx="16" ry="24"/>
-                            <ellipse cx="198" cy="154" rx="16" ry="24"/>
-                            <ellipse cx="232" cy="148" rx="15" ry="23"/>
-                            <ellipse cx="258" cy="138" rx="13" ry="22"/>
-                        </g>
-                        <!-- Detalhe quadriculado nos biscoitos -->
-                        <g stroke="#3E2723" stroke-width="1.2">
-                            <line x1="152" y1="145" x2="168" y2="145"/><line x1="150" y1="155" x2="170" y2="155"/><line x1="152" y1="165" x2="168" y2="165"/>
-                            <line x1="114" y1="145" x2="130" y2="145"/><line x1="112" y1="155" x2="132" y2="155"/>
-                            <line x1="190" y1="145" x2="206" y2="145"/><line x1="188" y1="155" x2="208" y2="155"/>
-                        </g>
-                    </svg>`;
+                return `
+                <img
+                    src="./tortaholandesa.jpeg"
+                    alt="Torta Holandesa"
+                    class="w-full h-48 object-cover rounded-2xl shadow-md"
+                />`;
 
                 case 'morango':
                     return `
-                    <svg viewBox="0 0 320 210" class="w-full h-48 object-contain drop-shadow-md">
-                        ${basePlate}
-                        <!-- Casquinha canelada dourada -->
-                        <path d="M52,115 L268,115 L256,170 Q160,185 64,170 Z" fill="#D49A6A" stroke="#B87D4B" stroke-width="2"/>
-                        <!-- Creme suave -->
-                        <ellipse cx="160" cy="115" rx="106" ry="26" fill="#FFFDF5"/>
-                        <!-- Morangos fresquinhos fatiados ao redor e no centro -->
-                        <g fill="#E53935" stroke="#B71C1C" stroke-width="1">
-                            <path d="M75,112 C75,100 92,100 92,112 C92,120 83,124 83,124 C83,124 75,120 75,112 Z"/>
-                            <path d="M105,122 C105,110 124,110 124,122 C124,130 114,135 114,135 C114,135 105,130 105,122 Z"/>
-                            <path d="M148,126 C148,113 170,113 170,126 C170,135 159,140 159,140 C159,140 148,135 148,126 Z"/>
-                            <path d="M194,122 C194,110 213,110 213,122 C213,130 203,135 203,135 C203,135 194,130 194,122 Z"/>
-                            <path d="M228,112 C228,100 245,100 245,112 C245,120 236,124 236,124 C236,124 228,120 228,112 Z"/>
-                            <!-- Morangos centrais -->
-                            <path d="M142,104 C142,92 162,92 162,104 C162,112 152,116 152,116 Z"/>
-                            <path d="M164,102 C164,90 182,90 182,102 C182,110 173,114 173,114 Z"/>
-                        </g>
-                        <!-- Folhinhas verdes frescas -->
-                        <path d="M155,95 Q162,86 170,95 Q162,99 155,95 Z" fill="#2E7D32"/>
-                        <path d="M135,118 Q142,112 148,118 Q142,122 135,118 Z" fill="#388E3C"/>
-                    </svg>`;
+                <img
+                    src="./tortademorango.jpeg"
+                    alt="Torta de Morango"
+                    class="w-full h-48 object-cover rounded-2xl shadow-md"
+                />`;
 
                 case 'limao':
                     return `
@@ -879,64 +842,30 @@
                         alt="Torta de Limão"
                         class="w-full h-48 object-cover rounded-2xl shadow-md"
                     />`;
+                    
                 case 'maracuja':
                     return `
-                    
-                    <svg viewBox="0 0 320 210" class="w-full h-48 object-contain drop-shadow-md">
-                        ${basePlate}
-                        <!-- Casquinha canelada -->
-                        <path d="M52,116 L268,116 L256,170 Q160,185 64,170 Z" fill="#D49A6A" stroke="#B87D4B" stroke-width="2"/>
-                        <!-- Creme de maracujá -->
-                        <ellipse cx="160" cy="116" rx="106" ry="26" fill="#FFF3B0"/>
-                        <!-- Calda brilhante de maracujá -->
-                        <ellipse cx="160" cy="114" rx="94" ry="21" fill="#FBC02D" opacity="0.85"/>
-                        <!-- Sementinhas de maracujá -->
-                        <g fill="#3E2723">
-                            <ellipse cx="115" cy="110" rx="2.5" ry="1.5"/><ellipse cx="135" cy="118" rx="2.5" ry="1.5"/>
-                            <ellipse cx="155" cy="108" rx="2.5" ry="1.5"/><ellipse cx="175" cy="119" rx="2.5" ry="1.5"/>
-                            <ellipse cx="198" cy="111" rx="2.5" ry="1.5"/><ellipse cx="145" cy="124" rx="2.5" ry="1.5"/>
-                            <ellipse cx="182" cy="106" rx="2.5" ry="1.5"/><ellipse cx="125" cy="105" rx="2.5" ry="1.5"/>
-                            <ellipse cx="165" cy="114" rx="2.5" ry="1.5"/><ellipse cx="210" cy="118" rx="2.5" ry="1.5"/>
-                        </g>
-                    </svg>`;
+                <img
+                    src="./tortamaracuja.jpeg"
+                    alt="Torta de Maracuja"
+                    class="w-full h-48 object-cover rounded-2xl shadow-md"
+                />`;
 
                 case 'pudim':
                     return `
-                    <svg viewBox="0 0 320 210" class="w-full h-48 object-contain drop-shadow-md">
-                        ${basePlate}
-                        <!-- Calda de caramelo escorrendo no prato -->
-                        <ellipse cx="160" cy="173" rx="105" ry="14" fill="#B85D19" opacity="0.85"/>
-                        <!-- Corpo do pudim cremoso -->
-                        <path d="M78,108 L242,108 L254,166 Q160,180 66,166 Z" fill="#FFE082"/>
-                        <!-- Topo caramelizado -->
-                        <ellipse cx="160" cy="108" rx="82" ry="22" fill="#D97724"/>
-                        <!-- Furo central do pudim -->
-                        <ellipse cx="160" cy="108" rx="26" ry="8" fill="#8D4004"/>
-                        <!-- Calda brilhante escorrendo nas laterais -->
-                        <path d="M82,112 Q95,135 90,165 M120,124 Q128,145 124,170 M195,124 Q202,148 198,170 M235,112 Q242,135 238,165" stroke="#C86414" stroke-width="5" stroke-linecap="round" fill="none"/>
-                    </svg>`;
+                <img
+                    src="./pudim.jpeg"
+                    alt="Pudim"
+                    class="w-full h-48 object-cover rounded-2xl shadow-md"
+                />`;
 
                 case 'banana':
-                    return `
-                    <svg viewBox="0 0 320 210" class="w-full h-48 object-contain drop-shadow-md">
-                        ${basePlate}
-                        <!-- Corpo fofinho do bolo integral de banana -->
-                        <path d="M68,115 L252,115 L258,166 Q160,182 62,166 Z" fill="#A1663A"/>
-                        <!-- Topo dourado do bolo -->
-                        <ellipse cx="160" cy="115" rx="92" ry="25" fill="#B97A45"/>
-                        <!-- Furo central -->
-                        <ellipse cx="160" cy="115" rx="25" ry="8" fill="#6D4122"/>
-                        <!-- Rodelas de banana caramelizadas no topo -->
-                        <g fill="#F5E6AB" stroke="#8D5B34" stroke-width="1.5">
-                            <ellipse cx="95" cy="112" rx="11" ry="6"/>
-                            <ellipse cx="122" cy="123" rx="12" ry="6.5"/>
-                            <ellipse cx="160" cy="128" rx="12" ry="6.5"/>
-                            <ellipse cx="198" cy="123" rx="12" ry="6.5"/>
-                            <ellipse cx="225" cy="112" rx="11" ry="6"/>
-                            <ellipse cx="130" cy="102" rx="10" ry="5"/>
-                            <ellipse cx="190" cy="102" rx="10" ry="5"/>
-                        </g>
-                    </svg>`;
+                   return `
+                <img
+                    src="./bolodebanana.jpeg"
+                    alt="Bolo de Banana"
+                    class="w-full h-48 object-cover rounded-2xl shadow-md"
+                />`;
             }
         }
 
